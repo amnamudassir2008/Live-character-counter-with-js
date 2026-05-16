@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body{
+    text-align: center;
+    padding-top: 100px;
+   background-color: aquamarine;
+   font-family: Arial, Helvetica, sans-serif;
+}
+textarea{
+    padding: 10px 10px;
+    font-size: 16px;
+    cursor: pointer;
+
+   
+    /* color: white; */
+    border: none;
+    border-radius: 5px;
+    
+}
+@media (max-width: 600px) {
+    body {
+        padding-top: 50px;
+    }
+    textarea {
+        width: 80%;
+        font-size: 14px;
+    }
+}
